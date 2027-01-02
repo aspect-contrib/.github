@@ -4,8 +4,7 @@ Repositories that [Aspect](https://aspect.build) maintains together with outside
 contributors:
 
 - **Bazel rule sets**.
-- **AXL extensions** for the [Aspect CLI](https://github.com/aspect-build/aspect-cli),
-  such as the language-specific BUILD file generators that `aspect generate` runs.
+- **AXL extensions** for the [Aspect CLI](https://github.com/aspect-build/aspect-cli).
 
 Aspect reviews and releases every repository here, and anyone can contribute to it.
 
